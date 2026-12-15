@@ -13,22 +13,22 @@ redirect_from:
   <title>Chengzhi Lu · NTU Singapore</title>
   <meta name="description" content="Chengzhi Lu, Postdoctoral Researcher at Nanyang Technological University. Systems for efficient and reliable AI inference, LLM agent serving and GPU sharing.">
   <link rel="icon" href="/images/favicon.ico">
-  <link rel="stylesheet" href="/assets/css/profile.css">
-  <script defer src="/assets/js/profile.js"></script>
+  <link rel="stylesheet" href="/assets/css/profile.css?v=2">
+  <script defer src="/assets/js/profile.js?v=2"></script>
 </head>
-<body id="about-me">
+<body id="top">
 <header>
   <nav class="wrap" aria-label="Main">
-    <a class="home" href="#about-me">
+    <a class="home" href="#top">
       <svg width="31" height="30" viewBox="0 0 32 30" aria-hidden="true" fill="currentColor">
         <path d="M0 9 16 1l16 8-16 8zM0 13l16 8 16-8v4l-16 8L0 17z"/>
         <path d="M0 20l16 8 16-8" fill="none" stroke="currentColor" stroke-width="2"/>
       </svg> Chengzhi Lu
     </a>
     <a href="#-research-interests">Research</a>
-    <a href="#-publications">Publications</a>
     <a class="news-link" href="#-news">News</a>
-    <a href="#background">Background</a>
+    <a href="#-publications">Publications</a>
+    <a href="#about-me">About Me</a>
     <a class="cv" href="pdfs/CV_eng_lucz.pdf">CV ↗</a>
   </nav>
 </header>
@@ -66,17 +66,6 @@ redirect_from:
       </div>
     </div>
   </section>
-  <section class="wrap section" id="-publications">
-    <div class="section-head">
-      <h2>Publications</h2>
-      <div class="filters" role="group" aria-label="Filter publications" hidden>
-        <button data-filter="all" aria-pressed="true">All</button>
-        <button data-filter="reviewed" aria-pressed="false">Peer-reviewed</button>
-        <button data-filter="preprint" aria-pressed="false">Preprints</button>
-      </div>
-    </div>
-    {% include publications.html %}
-  </section>
   <section class="wrap section" id="-news">
     <h2>News</h2>
     <dl>
@@ -85,8 +74,15 @@ redirect_from:
       <dt>Jul 2026</dt><dd>ReliefServe was accepted to ICPP 2026.</dd>
     </dl>
   </section>
+  <section class="wrap section" id="-publications">
+    <div class="section-head">
+      <h2>Selected Publications</h2>
+      <a href="/publications/">All publications →</a>
+    </div>
+    {% include publications.html selected=true %}
+  </section>
   <section class="wrap section" id="background">
-    <h2>Background</h2>
+    <h2 id="about-me">About Me</h2>
     <p>Previously, I was a postdoctoral researcher in the <a href="https://cds-macau.github.io/">Cloud and Distributed Systems Lab</a> at the University of Macau, supervised by <a href="https://www.fst.um.edu.mo/personal/czxu/">Chengzhong Xu (须成忠)</a>, <a href="https://www.fst.um.edu.mo/personal/huanlexu/">Huanle Xu (徐欢乐)</a> and <a href="https://people.ucas.edu.cn/~kejiang?language=en">Kejiang Ye (叶可江)</a>.</p>
     <h3 id="-educations">Education</h3>
     <dl>
@@ -115,11 +111,11 @@ redirect_from:
     <dl><dt>Winter 2021</dt><dd>Teaching Assistant, Computer Network, SIAT</dd></dl>
     <h3 id="-service">Service</h3>
     <dl>
-      <dt>Program committee</dt><dd>EuroDW 2026, FAISys 2025, ICWS 2025</dd>
-      <dt>Reviewer</dt><dd>TSC</dd>
+      <dt>TPC member</dt><dd>ICDCS 2027, CCGrid 2027, EuroDW 2026, FAISys 2025, ICWS 2025</dd>
+      <dt>Reviewer</dt><dd>IEEE TCC, IEEE TSC</dd>
     </dl>
   </section>
 </main>
-<footer class="wrap"><a href="mailto:chengzhilu1994@gmail.com">chengzhilu1994@gmail.com</a><a href="#about-me">Back to top ↑</a></footer>
+<footer class="wrap"><a href="mailto:chengzhilu1994@gmail.com">chengzhilu1994@gmail.com</a><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>

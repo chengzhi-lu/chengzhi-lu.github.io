@@ -1,0 +1,38 @@
+---
+layout: null
+permalink: /publications/
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications · Chengzhi Lu</title>
+  <meta name="description" content="Chengzhi Lu, Postdoctoral Researcher at Nanyang Technological University. Systems for efficient and reliable AI inference, LLM agent serving and GPU sharing.">
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/profile.css?v=2">
+  <script defer src="/assets/js/profile.js?v=2"></script>
+</head>
+<body id="about-me">
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a href="/">← Chengzhi Lu</a>
+    <a class="cv" href="/pdfs/CV_eng_lucz.pdf">CV ↗</a>
+  </nav>
+</header>
+<main>
+  <section class="wrap section" id="-publications">
+    <div class="section-head">
+      <h1>Publications</h1>
+      <div class="filters" role="group" aria-label="Filter publications" hidden>
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="reviewed" aria-pressed="false">Peer-reviewed</button>
+        <button data-filter="preprint" aria-pressed="false">Preprints</button>
+      </div>
+    </div>
+    {% include publications.html %}
+  </section>
+</main>
+<footer class="wrap"><a href="/">← Homepage</a><a href="#about-me">Back to top ↑</a></footer>
+</body>
+</html>

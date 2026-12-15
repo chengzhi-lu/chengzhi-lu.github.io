@@ -16,7 +16,7 @@ a:hover { text-decoration: underline }
 [id] { scroll-margin-top: 15px }
 header { border-bottom: 1px solid var(--rule) }
 nav, .home, .links, .links a, .topics h3, .section-head, footer { display: flex; align-items: center }
-nav { gap: 34px; height: 74px; font-size: 15px; font-weight: 500 }
+nav { white-space: nowrap; gap: 34px; height: 74px; font-size: 15px; font-weight: 500 }
 nav a { color: var(--body) }
 .home { margin-right: auto; gap: 10px; color: var(--ink); font-size: 19px; font-weight: 650; letter-spacing: -.5px }
 .home svg, .cv { color: var(--accent) }
@@ -84,7 +84,8 @@ button[aria-pressed=true], button:hover { color: var(--accent); border-color: cu
 .paper p { margin-top: 5px; font-size: 15px }
 .extra, .award { margin-left: 6px; white-space: nowrap; font-weight: 600 }
 .award { color: #925100 }
-#-news, #background { border-top: 1px solid var(--rule); padding-block: 38px }
+#-news { padding-block: 34px 28px }
+#-publications, #background { border-top: 1px solid var(--rule); padding-block: 38px }
 dl { display: grid; grid-template-columns: 20% 1fr; gap: 8px 0; margin-top: 14px }
 #background h3 { margin-top: 28px }
 #background p { margin-top: 18px }
@@ -116,7 +117,7 @@ footer { margin-top: 30px; border-top: 1px solid var(--rule); padding-block: 28p
   .topics h3 { font-size: 19px; margin-bottom: 6px }
   .topics svg { width: 24px }
   h2 { font-size: 32px }
-  .research, .section, #-news, #background { padding-block: 30px }
+  .research, .section, #-news, #-publications, #background { padding-block: 30px }
   .paper, dl { display: block }
   .paper { padding-block: 18px }
   .venue { margin-bottom: 5px }

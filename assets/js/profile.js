@@ -1,7 +1,7 @@
 const filters = document.querySelector('.filters');
 const papers = document.querySelectorAll('.paper');
-filters.hidden = false;
-filters.addEventListener('click', event => {
+if (filters) filters.hidden = false;
+filters?.addEventListener('click', event => {
   const button = event.target.closest('button');
   if (!button) return;
   const kind = button.dataset.filter;
@@ -14,7 +14,7 @@ filters.addEventListener('click', event => {
 });
 
 // The profile remains usable when the optional Scholar feed is unavailable.
-fetch('https://cdn.jsdelivr.net/gh/chengzhi-lu/chengzhi-lu.github.io@google-scholar-stats/gs_data_shieldsio.json')
+if (document.querySelector('#citations')) fetch('https://cdn.jsdelivr.net/gh/chengzhi-lu/chengzhi-lu.github.io@google-scholar-stats/gs_data_shieldsio.json')
   .then(response => response.json())
   .then(data => {
     if (/^[\d,]+$/.test(data.message)) {
