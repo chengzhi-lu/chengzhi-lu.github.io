@@ -87,8 +87,9 @@ button[aria-pressed=true], button:hover { color: var(--accent); border-color: cu
 #-news { padding-block: 34px 28px }
 #-publications, #background { border-top: 1px solid var(--rule); padding-block: 38px }
 dl { display: grid; grid-template-columns: 20% 1fr; gap: 8px 0; margin-top: 14px }
-#background h3 { margin-top: 28px }
-#background p { margin-top: 18px }
+#background h2 { font-family: inherit; font-size: 21px; font-weight: 600; line-height: 1.35; letter-spacing: -.02em }
+#background dl + h2 { margin-top: 28px }
+.bio p + p { margin-top: 12px; font-size: 1rem }
 footer { margin-top: 30px; border-top: 1px solid var(--rule); padding-block: 28px; font-size: 14px }
 @media(max-width: 950px) {
   .intro { grid-template-columns: 1fr 210px; column-gap: 4% }
