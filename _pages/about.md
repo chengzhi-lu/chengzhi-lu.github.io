@@ -24,8 +24,11 @@ Here is my <a href="pdfs/CV_eng_lucz.pdf">CV</a>. Feel free to email me if you a
 <!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
 # ✨ Research Interests
-- Cloud Computing: Resource management and task scheduling in the large-scale cluster
-- LLM inference systems: Task scheduling, Hierarchy KVC management, Adaptive execution process optimization
+
+I build systems for efficient and reliable AI inference.
+
+- **LLM agent serving.** As agents call tools and accumulate context, their sessions compete for KV cache space. I study how this contention can keep a system overloaded after a traffic surge ends and how to restore performance through admission control and cache management.
+- **GPU sharing.** I design runtime mechanisms that let workloads share a GPU while keeping latency predictable. My focus is on adjusting resource allocations as demand changes, even while GPU kernels are running.
 
 # 🔥 News
 - *2026.10*: &nbsp;🎉🎉 Aries is accepted by SoCC 2026 (Vision Track).
@@ -45,6 +48,10 @@ Here is my <a href="pdfs/CV_eng_lucz.pdf">CV</a>. Feel free to email me if you a
 - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 </div>
 </div> -->
+- <span class="conf_title_badge">arXiv 2026 (Preprint)</span> [Contexture: Runtime Context Eviction for High-Throughput Agent Serving](https://arxiv.org/abs/2611.26980), Colin Hong, Bryan Shan, Wei Siong Pang, **Chengzhi Lu**, Xu Guo, Nitin Shivaraman, Tao Luo, Esha Choukse, Kisson Lin, Dmitrii Ustiugov.
+
+- <span class="conf_title_badge">arXiv 2026 (Preprint)</span> [When Cache Pressure Becomes a Trap: Metastability in Agent Serving](https://arxiv.org/abs/2611.02543), **Chengzhi Lu**, Boxi Zhou, Yanying Lin, Dmitrii Ustiugov.
+
 - <span class="conf_title_badge">ICPP 2026</span> [ReliefServe: Relieving GPU Pressure in Multi-Model Serving via Selective CPU Escape](https://doi.org/10.1145/3832810.3832827), Shijie Peng, Yanying Lin, **Chengzhi Lu**, Shuaipeng Wu, Chengzhong Xu, Kejiang Ye. <span class='show_paper_citations' data='0rd91dYAAAAJ:Zph67rFs4hoC'></span>
 
 - <span class="conf_title_badge">SoCC 2026 (Vision)</span> [Rethinking AI Cloud Infrastructure for Agentic Serving Systems with the Aries Experimentation Framework](https://arxiv.org/abs/2607.29069), JooYoung Park, Leonid Kondrashov, Boxi Zhou, Hongrui Liu, Zonghao Liu, **Chengzhi Lu**, Riccardo Mancini, Esha Choukse, Haris Javaid, German Sviridov, Tao Peng, Chen Zhao, Marios Kogias, Luo Mai, Anastasia Avdeeva, Aleksei Gusev, Dmitrii Ustiugov. <span class='show_paper_citations' data='0rd91dYAAAAJ:KlAtU1dfN6UC'></span>
