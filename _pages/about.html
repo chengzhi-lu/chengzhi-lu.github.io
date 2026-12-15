@@ -1,0 +1,125 @@
+---
+layout: null
+permalink: /
+redirect_from:
+  - /about/
+  - /about.html
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chengzhi Lu · NTU Singapore</title>
+  <meta name="description" content="Chengzhi Lu, Postdoctoral Researcher at Nanyang Technological University. Systems for efficient and reliable AI inference, LLM agent serving and GPU sharing.">
+  <link rel="icon" href="/images/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/profile.css">
+  <script defer src="/assets/js/profile.js"></script>
+</head>
+<body id="about-me">
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="home" href="#about-me">
+      <svg width="31" height="30" viewBox="0 0 32 30" aria-hidden="true" fill="currentColor">
+        <path d="M0 9 16 1l16 8-16 8zM0 13l16 8 16-8v4l-16 8L0 17z"/>
+        <path d="M0 20l16 8 16-8" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg> Chengzhi Lu
+    </a>
+    <a href="#-research-interests">Research</a>
+    <a href="#-publications">Publications</a>
+    <a class="news-link" href="#-news">News</a>
+    <a href="#background">Background</a>
+    <a class="cv" href="pdfs/CV_eng_lucz.pdf">CV ↗</a>
+  </nav>
+</header>
+<main>
+  <section class="wrap intro">
+    <div class="identity">
+      <h1>Chengzhi Lu <span lang="zh">卢澄志</span></h1>
+      <p class="role">Postdoctoral Researcher <span>NTU Singapore</span></p>
+    </div>
+    <div class="portrait">
+      <div class="crop"><img src="images/android-chrome-512x512.png" alt="Chengzhi Lu speaking at ChinaSys"></div>
+    </div>
+    <div class="bio">
+      <p>I build systems for <strong>efficient and reliable AI inference</strong>. I work with <a href="https://ustiugov.github.io/">Dmitrii Ustiugov</a> in the Hyperscale Systems and Cloud Architecture Lab at Nanyang Technological University.</p>
+      <div class="links">
+        <a href="mailto:chengzhilu1994@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a href="https://scholar.google.com/citations?user=XRi4i9kAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24"><path d="m1 9 11-6 11 6-11 6zM5 12v5q7 6 14 0v-5M22 10v7"/></svg>Google Scholar<span id="citations"></span></a>
+        <a href="https://github.com/chengzhi-lu"><svg viewBox="0 0 24 24"><path d="M9 21v-3c-4 1-4-2-6-2m12 5v-4c0-1-.3-1.5-1-2 4-.5 6-2 6-6q0-2-1.5-3.5Q19 4 18.5 2.4 17 2.4 15 4a13 13 0 0 0-6 0Q7 2.4 5.5 2.4 5 4 5.5 5.5 4 7 4 9c0 4 2 5.5 6 6-.7.5-1 1-1 2v4"/></svg>GitHub</a>
+        <a href="https://orcid.org/0000-0002-6421-3828">ORCID ↗</a>
+      </div>
+    </div>
+  </section>
+  <section id="-research-interests" class="research">
+    <div class="wrap">
+      <h2>Research</h2>
+      <div class="topics">
+        <div>
+          <h3><svg viewBox="0 0 32 32"><path d="M2 9h12l5 14h11M2 23h8l5-14h15"/><circle cx="5" cy="9" r="3"/><circle cx="27" cy="23" r="3"/></svg>LLM agent serving</h3>
+          <p>As agents accumulate context, their sessions compete for KV cache space. I study why a brief traffic surge can cause lasting overload and how admission control and cache management can restore performance.</p>
+        </div>
+        <div>
+          <h3><svg viewBox="0 0 32 32"><rect x="6" y="6" width="20" height="20" rx="3"/><path d="M11 6V2m5 4V2m5 4V2M11 30v-4m5 4v-4m5 4v-4M2 11h4m-4 5h4m-4 5h4m20-10h4m-4 5h4m-4 5h4M11 11h10v10H11z"/></svg>GPU sharing</h3>
+          <p>I design runtime mechanisms that let workloads share a GPU while keeping latency predictable. I focus on adjusting resource allocations as demand changes, even while GPU kernels are running.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section" id="-publications">
+    <div class="section-head">
+      <h2>Publications</h2>
+      <div class="filters" role="group" aria-label="Filter publications" hidden>
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="reviewed" aria-pressed="false">Peer-reviewed</button>
+        <button data-filter="preprint" aria-pressed="false">Preprints</button>
+      </div>
+    </div>
+    {% include publications.html %}
+  </section>
+  <section class="wrap section" id="-news">
+    <h2>News</h2>
+    <dl>
+      <dt>Oct 2026</dt><dd>Aries was accepted to the SoCC 2026 Vision Track.</dd>
+      <dt>Sep 2026</dt><dd>TokenScale was accepted to SoCC 2026.</dd>
+      <dt>Jul 2026</dt><dd>ReliefServe was accepted to ICPP 2026.</dd>
+    </dl>
+  </section>
+  <section class="wrap section" id="background">
+    <h2>Background</h2>
+    <p>Previously, I was a postdoctoral researcher in the <a href="https://cds-macau.github.io/">Cloud and Distributed Systems Lab</a> at the University of Macau, supervised by <a href="https://www.fst.um.edu.mo/personal/czxu/">Chengzhong Xu (须成忠)</a>, <a href="https://www.fst.um.edu.mo/personal/huanlexu/">Huanle Xu (徐欢乐)</a> and <a href="https://people.ucas.edu.cn/~kejiang?language=en">Kejiang Ye (叶可江)</a>.</p>
+    <h3 id="-educations">Education</h3>
+    <dl>
+      <dt>Sep 2019 – Jan 2025</dt><dd>Ph.D. in Computer Science, University of Chinese Academy of Sciences</dd>
+      <dt>Sep 2016 – Sep 2018</dt><dd>Master’s in Software Engineering, Zhejiang University</dd>
+      <dt>Sep 2012 – Jun 2016</dt><dd>B.S. in Computer Science, Wuhan University</dd>
+    </dl>
+    <h3 id="-internships">Internships and research experience</h3>
+    <dl>
+      <dt>Feb 2022 – Dec 2024</dt><dd>Research Assistant, University of Macau</dd>
+      <dt>Jan 2020 – Feb 2021</dt><dd>Research Intern, Alibaba Group</dd>
+    </dl>
+    <h3 id="-honors-and-awards">Honors and awards</h3>
+    <dl>
+      <dt>2021 – 2024</dt><dd>Dean’s Award for Academic Performance, SIAT, CAS</dd>
+      <dt>Jan 2022</dt><dd>Outstanding Student, UCAS</dd>
+      <dt>Feb 2019</dt><dd>Outstanding Student, SIAT, CAS</dd>
+      <dt>Jul 2018</dt><dd>Outstanding Graduates, ZJU</dd>
+    </dl>
+    <h3 id="-talks">Talks</h3>
+    <dl>
+      <dt>Nov – Dec 2024</dt><dd><a href="pdfs/SC24-slides.pdf">SMIless: Serving DAG-based Inference with Dynamic Invocations under Serverless Computing</a><br>ChinaSys 2024 Fall, Tianjin (Dec) · ShanCheng Conference, Chongqing (Nov) · SC 2024, Atlanta (Nov)</dd>
+      <dt>Jul 2023</dt><dd>ChinaSys 2023 Summer, Wuhan, China<br>Understanding and Optimizing Workloads for Unified Resource Management in Large Cloud Platforms</dd>
+    </dl>
+    <h3 id="-teaching">Teaching</h3>
+    <dl><dt>Winter 2021</dt><dd>Teaching Assistant, Computer Network, SIAT</dd></dl>
+    <h3 id="-service">Service</h3>
+    <dl>
+      <dt>Program committee</dt><dd>EuroDW 2026, FAISys 2025, ICWS 2025</dd>
+      <dt>Reviewer</dt><dd>TSC</dd>
+    </dl>
+  </section>
+</main>
+<footer class="wrap"><a href="mailto:chengzhilu1994@gmail.com">chengzhilu1994@gmail.com</a><a href="#about-me">Back to top ↑</a></footer>
+</body>
+</html>
